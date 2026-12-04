@@ -5,7 +5,7 @@
 
 DexPaprika tools for LangChain agents. No API key and no signup to start: the
 [DexPaprika API](https://docs.dexpaprika.com) free tier is keyless, so your agent
-gets DEX market data across every supported blockchain (36 chains, 33M+ tokens,
+gets DEX market data across every supported blockchain (35 chains, 33M+ tokens,
 36M+ pools) as soon as you install the package.
 
 We built these tools for LLM consumption: descriptions tell the model exactly
@@ -21,7 +21,7 @@ pip install -U langchain-dexpaprika
 
 No credentials to configure. This package calls the keyless free tier and sends
 no API key, so there is no environment variable to set. The free tier is keyless,
-with data delayed up to 15 seconds; see
+with data delayed up to 60 seconds; see
 https://docs.dexpaprika.com/knowledge-base/rate-limits for the current rates and
 quotas, and https://dexpaprika.com/api/pricing for the paid tiers.
 
